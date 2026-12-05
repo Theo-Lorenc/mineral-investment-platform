@@ -1,0 +1,1 @@
+CREATE DATABASE mineral_db;
