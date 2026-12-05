@@ -1,21 +1,13 @@
 import pandas as pd
 
-def clean_minerals(df: pd.DataFrame) -> pd.DataFrame:
-    """Remove duplicate minerals."""
-    
-    return df.drop_duplicates()
+def transform_minerals(df: pd.DataFrame) -> pd.DataFrame:
+    df = df.drop_duplicates()
+    return df
 
-def technology_count(df):
-    return (
-        df.groupby("mineral_name")
-        .size()
-        .reset_index(name="technology_count")
-    )
+def transform_companies(df: pd.DataFrame) -> pd.DataFrame:
+    df = df.drop_duplicates()
+    return df
 
-def company_exposure(df):
-
-    return (
-        df.groupby("company_name")
-        .size()
-        .reset_index(name="mineral_exposure")
-    )
+def transform_technologies(df: pd.DataFrame) -> pd.DataFrame:
+    df = df.drop_duplicates()
+    return df

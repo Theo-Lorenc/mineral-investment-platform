@@ -1,8 +1,8 @@
-mineral_name,technology_name
-Lithium,EV Batteries
-Nickel,EV Batteries
-Copper,EV Batteries
-Copper,Data Centres
-Copper,Wind Turbines
-Rare Earths,Wind Turbines
-Rare Earths,AI Infrastructure
+mineral_id,technology_id
+1,1
+2,1
+2,2
+2,3
+3,1
+6,3
+6,5

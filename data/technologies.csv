@@ -1,7 +1,7 @@
-technology_name,sector
-EV Batteries,Transport
-Data Centres,AI
-Wind Turbines,Renewables
-Solar Panels,Renewables
-Semiconductors,Technology
-AI Infrastructure,AI
+technology_id,technology_name,sector
+1,EV Batteries,Transport
+2,Data Centres,AI
+3,Wind Turbines,Renewables
+4,Solar Panels,Renewables
+5,AI Infrastructure,AI
+6,Semiconductors,Technology

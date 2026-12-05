@@ -1,12 +1,9 @@
-company_name,mineral_name
-Rio Tinto,Copper
-Rio Tinto,Iron Ore
-
-BHP,Copper
-BHP,Nickel
-
-Glencore,Copper
-Glencore,Zinc
-
-Anglo American,Copper
-Anglo American,Rare Earths
+company_id,mineral_id
+1,2
+1,5
+2,2
+2,3
+3,2
+3,4
+4,2
+4,6

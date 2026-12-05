@@ -1,8 +1,7 @@
-mineral_name,category,major_use
-Lithium,Battery,EV Batteries
-Copper,Industrial,Electronics
-Nickel,Battery,EV Batteries
-Zinc,Industrial,Galvanized Steel
-Iron Ore,Industrial,Construction
-Rare Earths,Critical,Magnets
-Copper,Industrial,Electronics
+mineral_id,mineral_name,category
+1,Lithium,Battery
+2,Copper,Industrial
+3,Nickel,Battery
+4,Zinc,Industrial
+5,Iron Ore,Industrial
+6,Rare Earths,Critical
