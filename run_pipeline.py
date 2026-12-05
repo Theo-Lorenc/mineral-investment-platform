@@ -1,5 +1,7 @@
 from pipeline.extract import extract_minerals
 from pipeline.transform import clean_minerals
+from pipeline.load import load_minerals
+
 
 def main():
 
@@ -7,4 +9,9 @@ def main():
 
     mineral = clean_minerals(minerals)
 
-    print(mineral)
+    load_minerals(mineral)
+
+    print("pipeline completed.")
+
+if __name__ == "__main__":
+    main()
