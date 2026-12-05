@@ -1,17 +1,35 @@
-from pipeline.extract import extract_minerals
-from pipeline.transform import clean_minerals
-from pipeline.load import load_minerals
+from pipeline.extract import (
+    extract_minerals,
+    extract_mineral_technology,
+)
 
+from pipeline.transform import (
+    clean_minerals,
+    technology_count,
+)
 
 def main():
 
     minerals = extract_minerals()
 
-    mineral = clean_minerals(minerals)
+    minerals = clean_minerals(minerals)
 
-    load_minerals(mineral)
+    print("\nMinerals Loaded")
+    print(minerals)
 
-    print("pipeline completed.")
+    print(f"\nTotal Minerals: {len(minerals)}")
+
+    relationships = extract_mineral_technology()
+
+    print("\nMineral Technology Relationships")
+    print(relationships)
+
+    relationships = extract_mineral_technology()
+
+    exposure = technology_count(relationships)
+
+    print("\nTechnology Exposure")
+    print(exposure)
 
 if __name__ == "__main__":
     main()

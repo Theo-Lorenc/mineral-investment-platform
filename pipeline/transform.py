@@ -11,3 +11,11 @@ def technology_count(df):
         .size()
         .reset_index(name="technology_count")
     )
+
+def company_exposure(df):
+
+    return (
+        df.groupby("company_name")
+        .size()
+        .reset_index(name="mineral_exposure")
+    )
